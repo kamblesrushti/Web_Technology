@@ -148,7 +148,7 @@ for (let frui of fruit) {
 // Mostly used with objects
 // Gives property names, not values directly
 let student = {
-  name: "Shweta",
+  name: "Srushti",
   age: 21,
   branch: "AIML"
 };

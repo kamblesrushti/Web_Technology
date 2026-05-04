@@ -12,9 +12,9 @@
 //  console.log(c);
 
 // activity - 1 display student information 
-let name="Shweta";
-let roll_no=32;
-let email="shweta@gmail.com";
+let name="Srushti";
+let roll_no=47;
+let email="srushti@gmail.com";
 console.log(  name, roll_no, email);
 document.writeln(name,roll_no,email)
 
